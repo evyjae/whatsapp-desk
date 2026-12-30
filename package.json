@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-desk",
+  "productName": "WhatsApp Desk",
+  "version": "1.0.0",
+  "description": "Lightweight WhatsApp Desktop client for macOS 10.15 Catalina+",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "32.3.3"
+  }
+}
